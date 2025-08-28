@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "K+YZ7wcaqfhvOuV6LvYDwuf7P/kCqBUxP3etYrlJPuY=",
+  "Source": "SupportTicketAPI",
+  "BasePath": "_content/SupportTicketAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
